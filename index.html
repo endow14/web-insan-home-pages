@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ko" data-radius="soft">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>인산시스템(주): 대용량 스토리지 인프라 구축</title>
+<meta name="description" content="인산시스템(주)은 HS효성인포메이션시스템 공인 파트너로, 스토리지 · 클라우드 · 빅데이터 인프라를 상담하고 구축합니다.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+  <script defer src="./assets/index-Nt1vUkAw.js"></script>
+  <link rel="stylesheet" href="./assets/index-DyBZhwQk.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">본문으로 건너뛰기</a>
+    <a class="nav__logo" href="#top"><img src="./images/logo-ko.png" width="1585" height="343" alt="인산시스템(주)"></a>
+    <nav class="nav__links" aria-label="주 메뉴">
+      <div class="nav__item"><a class="nav__link" href="#about">회사소개</a></div>
+      <div class="nav__item"><a class="nav__link" href="#storage">스토리지</a></div>
+      <div class="nav__item"><a class="nav__link" href="#san">SAN 스위치</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cloud">클라우드</a></div>
+      <div class="nav__item"><a class="nav__link" href="#bigdata">빅데이터</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">온라인문의</a></div>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="메뉴 열기"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <svg class="hero-fx" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="ln" d="M1010.0,-50.0 L677.4,142.0"/><path class="ln" d="M1065.4,-18.0 L732.9,174.0"/><path class="ln" d="M1120.9,14.0 L788.3,206.0"/><path class="ln" d="M1176.3,46.0 L843.7,238.0"/><path class="ln" d="M1231.7,78.0 L899.1,270.0"/><path class="ln" d="M1287.1,110.0 L954.6,302.0"/><path class="ln" d="M1342.6,142.0 L1010.0,334.0"/><path class="ln" d="M1010.0,-50.0 L1342.6,142.0"/><path class="ln" d="M954.6,-18.0 L1287.1,174.0"/><path class="ln" d="M899.1,14.0 L1231.7,206.0"/><path class="ln" d="M843.7,46.0 L1176.3,238.0"/><path class="ln" d="M788.3,78.0 L1120.9,270.0"/><path class="ln" d="M732.9,110.0 L1065.4,302.0"/><path class="ln" d="M677.4,142.0 L1010.0,334.0"/><polygon class="pl" points="1010.0,78.0 1120.9,142.0 1010.0,206.0 899.1,142.0"/><polygon class="pl" points="1010.0,55.0 1120.9,119.0 1010.0,183.0 899.1,119.0"/><polygon class="pl" points="1010.0,31.9 1120.9,95.9 1010.0,159.9 899.1,95.9"/><polygon class="pl" points="1287.1,110.0 1342.6,142.0 1287.1,174.0 1231.7,142.0"/><polygon class="pl" points="732.9,110.0 788.3,142.0 732.9,174.0 677.4,142.0"/><circle class="dt" cx="1010.0" cy="-50.0" r="2.6"/><circle class="dt" cx="1342.6" cy="142.0" r="2.6"/><circle class="dt" cx="677.4" cy="142.0" r="2.6"/><circle class="dt" cx="1010.0" cy="334.0" r="2.6"/><circle class="dt" cx="1176.3" cy="46.0" r="2.6"/><circle class="dt" cx="843.7" cy="46.0" r="2.6"/><circle class="dt" cx="1176.3" cy="238.0" r="2.6"/><circle class="dt" cx="843.7" cy="238.0" r="2.6"/><circle class="lamp" r="3.2" style="offset-path:path('M1065.4 -18.0 L732.9 174.0');animation-duration:10.0s,1.3s;animation-delay:-0.0s,-0.0s"/><circle class="lamp" r="3.2" style="offset-path:path('M843.7 238.0 L1176.3 46.0');animation-duration:13.0s,1.8s;animation-delay:-2.3s,-0.4s"/><circle class="lamp" r="3.2" style="offset-path:path('M1287.1 110.0 L954.6 302.0');animation-duration:11.0s,2.3s;animation-delay:-4.6s,-0.8s"/><circle class="lamp" r="3.2" style="offset-path:path('M1287.1 174.0 L954.6 -18.0');animation-duration:14.0s,1.3s;animation-delay:-6.9s,-1.2s"/><circle class="lamp" r="3.2" style="offset-path:path('M843.7 46.0 L1176.3 238.0');animation-duration:12.0s,1.8s;animation-delay:-0.2s,-1.6s"/><circle class="lamp" r="3.2" style="offset-path:path('M1065.4 302.0 L732.9 110.0');animation-duration:10.0s,2.3s;animation-delay:-4.5s,-2.0s"/><path class="ln" d="M600.0,520.0 L309.0,688.0"/><path class="ln" d="M648.5,548.0 L357.5,716.0"/><path class="ln" d="M697.0,576.0 L406.0,744.0"/><path class="ln" d="M745.5,604.0 L454.5,772.0"/><path class="ln" d="M794.0,632.0 L503.0,800.0"/><path class="ln" d="M842.5,660.0 L551.5,828.0"/><path class="ln" d="M891.0,688.0 L600.0,856.0"/><path class="ln" d="M600.0,520.0 L891.0,688.0"/><path class="ln" d="M551.5,548.0 L842.5,716.0"/><path class="ln" d="M503.0,576.0 L794.0,744.0"/><path class="ln" d="M454.5,604.0 L745.5,772.0"/><path class="ln" d="M406.0,632.0 L697.0,800.0"/><path class="ln" d="M357.5,660.0 L648.5,828.0"/><path class="ln" d="M309.0,688.0 L600.0,856.0"/><polygon class="pl" points="600.0,632.0 697.0,688.0 600.0,744.0 503.0,688.0"/><polygon class="pl" points="600.0,611.8 697.0,667.8 600.0,723.8 503.0,667.8"/><polygon class="pl" points="600.0,591.7 697.0,647.7 600.0,703.7 503.0,647.7"/><polygon class="pl" points="842.5,660.0 891.0,688.0 842.5,716.0 794.0,688.0"/><polygon class="pl" points="357.5,660.0 406.0,688.0 357.5,716.0 309.0,688.0"/><circle class="dt" cx="600.0" cy="520.0" r="2.6"/><circle class="dt" cx="891.0" cy="688.0" r="2.6"/><circle class="dt" cx="309.0" cy="688.0" r="2.6"/><circle class="dt" cx="600.0" cy="856.0" r="2.6"/><circle class="dt" cx="745.5" cy="604.0" r="2.6"/><circle class="dt" cx="454.5" cy="604.0" r="2.6"/><circle class="dt" cx="745.5" cy="772.0" r="2.6"/><circle class="dt" cx="454.5" cy="772.0" r="2.6"/><circle class="lamp" r="3.2" style="offset-path:path('M648.5 548.0 L357.5 716.0');animation-duration:13.0s,1.3s;animation-delay:-3.0s,-0.0s"/><circle class="lamp" r="3.2" style="offset-path:path('M454.5 772.0 L745.5 604.0');animation-duration:11.0s,1.8s;animation-delay:-5.3s,-0.4s"/><circle class="lamp" r="3.2" style="offset-path:path('M842.5 660.0 L551.5 828.0');animation-duration:14.0s,2.3s;animation-delay:-7.6s,-0.8s"/><circle class="lamp" r="3.2" style="offset-path:path('M842.5 716.0 L551.5 548.0');animation-duration:12.0s,1.3s;animation-delay:-0.9s,-1.2s"/><circle class="lamp" r="3.2" style="offset-path:path('M454.5 604.0 L745.5 772.0');animation-duration:10.0s,1.8s;animation-delay:-5.2s,-1.6s"/><circle class="lamp" r="3.2" style="offset-path:path('M648.5 828.0 L357.5 660.0');animation-duration:13.0s,2.3s;animation-delay:-4.5s,-2.0s"/></svg>
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-6">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>HS효성인포메이션시스템 공인 파트너</p>
+        <h1 id="hero-h"><span class="nw">대용량 스토리지</span> <span class="nw">인프라 구축</span></h1>
+        <p class="hero__lead">올플래시 · 하이브리드 스토리지와 데이터 보호를 중심으로,<br class="br-pc"> 클라우드와 빅데이터 환경까지 상담부터 구축까지 함께합니다.</p>
+        <div class="btn-row">
+          <a class="btn btn--secondary" href="#storage">스토리지 보기</a>
+        </div>
+      </div>
+      <div class="hero__art span-5 start-8" aria-hidden="true">
+        <div class="rack-stage"><div class="rack"><div class="u" style="--y:0"><b class="f f1"><i class="led r" style="left:1.0em;animation-delay:-0.0s"></i><i class="led" style="left:2.1em;animation-delay:-0.5s"></i><i class="led" style="left:3.2em;animation-delay:-0.9s"></i><i class="led" style="left:4.3em;animation-delay:-1.4s"></i></b><b class="f f2"></b><b class="f f3"><i class="led r" style="left:1.0em;animation-delay:-0.0s"></i><i class="led" style="left:2.1em;animation-delay:-0.5s"></i><i class="led" style="left:3.2em;animation-delay:-0.9s"></i><i class="led" style="left:4.3em;animation-delay:-1.4s"></i></b><b class="f f4"></b></div><div class="u" style="--y:1"><b class="f f1"><i class="led" style="left:1.0em;animation-delay:-0.7s"></i><i class="led" style="left:2.1em;animation-delay:-1.1s"></i><i class="led" style="left:3.2em;animation-delay:-1.6s"></i><i class="led r" style="left:4.3em;animation-delay:-2.0s"></i></b><b class="f f2"></b><b class="f f3"><i class="led" style="left:1.0em;animation-delay:-0.7s"></i><i class="led" style="left:2.1em;animation-delay:-1.1s"></i><i class="led" style="left:3.2em;animation-delay:-1.6s"></i><i class="led r" style="left:4.3em;animation-delay:-2.0s"></i></b><b class="f f4"></b></div><div class="u" style="--y:2"><b class="f f1"><i class="led" style="left:1.0em;animation-delay:-1.4s"></i><i class="led" style="left:2.1em;animation-delay:-1.8s"></i><i class="led r" style="left:3.2em;animation-delay:-2.3s"></i><i class="led" style="left:4.3em;animation-delay:-0.4s"></i></b><b class="f f2"></b><b class="f f3"><i class="led" style="left:1.0em;animation-delay:-1.4s"></i><i class="led" style="left:2.1em;animation-delay:-1.8s"></i><i class="led r" style="left:3.2em;animation-delay:-2.3s"></i><i class="led" style="left:4.3em;animation-delay:-0.4s"></i></b><b class="f f4"></b></div><div class="u" style="--y:3"><b class="f f1"><i class="led" style="left:1.0em;animation-delay:-2.1s"></i><i class="led r" style="left:2.1em;animation-delay:-0.1s"></i><i class="led" style="left:3.2em;animation-delay:-0.6s"></i><i class="led" style="left:4.3em;animation-delay:-1.0s"></i></b><b class="f f2"></b><b class="f f3"><i class="led" style="left:1.0em;animation-delay:-2.1s"></i><i class="led r" style="left:2.1em;animation-delay:-0.1s"></i><i class="led" style="left:3.2em;animation-delay:-0.6s"></i><i class="led" style="left:4.3em;animation-delay:-1.0s"></i></b><b class="f f4"></b></div><div class="u" style="--y:4"><b class="f f1"><i class="led r" style="left:1.0em;animation-delay:-0.4s"></i><i class="led" style="left:2.1em;animation-delay:-0.9s"></i><i class="led" style="left:3.2em;animation-delay:-1.3s"></i><i class="led" style="left:4.3em;animation-delay:-1.8s"></i></b><b class="f f2"></b><b class="f f3"><i class="led r" style="left:1.0em;animation-delay:-0.4s"></i><i class="led" style="left:2.1em;animation-delay:-0.9s"></i><i class="led" style="left:3.2em;animation-delay:-1.3s"></i><i class="led" style="left:4.3em;animation-delay:-1.8s"></i></b><b class="f f4"></b></div><div class="u" style="--y:5"><b class="f f1"><i class="led" style="left:1.0em;animation-delay:-1.1s"></i><i class="led" style="left:2.1em;animation-delay:-1.6s"></i><i class="led" style="left:3.2em;animation-delay:-2.0s"></i><i class="led r" style="left:4.3em;animation-delay:-0.0s"></i></b><b class="f f2"></b><b class="f f3"><i class="led" style="left:1.0em;animation-delay:-1.1s"></i><i class="led" style="left:2.1em;animation-delay:-1.6s"></i><i class="led" style="left:3.2em;animation-delay:-2.0s"></i><i class="led r" style="left:4.3em;animation-delay:-0.0s"></i></b><b class="f f4"></b></div><b class="lid"></b><b class="base"></b></div></div>
+
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section intro" id="about" aria-labelledby="intro-h">
+    <div class="wrap grid">
+      <p class="span-12 sys__sub">회사소개</p>
+      <h2 id="intro-h" class="span-8 intro__title">기업 데이터센터에 필요한 인프라를 제안하고 구축합니다</h2>
+      <p class="span-6 intro__p">기업 데이터센터는 장비 하나하나에 묶여 있던 방식에서, 소프트웨어로 인프라 전체를 정의하고 운영하는 방식으로 바뀌고 있습니다. 바꾸는 순서와 지금 환경에 맞는 구성을 함께 정할 파트너가 필요합니다.</p>
+      <p class="span-6 intro__p">인산시스템(주)은 HS효성인포메이션시스템의 공인 파트너로서 히타치 밴타라(Hitachi Vantara) 제품을 바탕으로 스토리지 · 클라우드 · 빅데이터 인프라를 제안하고 구축합니다. 관리에 드는 사람과 시간을 줄이면서 필요한 만큼 늘릴 수 있는 구성을 찾아 드립니다.</p>
+    </div>
+  </section>
+
+  <section class="section company" id="company" aria-labelledby="company-h">
+    <div class="wrap grid">
+      <div class="span-5">
+        <h3 id="company-h" class="t-h2">회사 정보</h3>
+        <p class="company__partner">HS효성인포메이션시스템 공인 파트너<br><span class="en">Authorized Partner</span></p>
+        <div class="loc-map" id="loc-map" role="region" aria-label="인산시스템 위치 지도" hidden></div>
+        <a class="loc loc--map" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%95%84%EC%B0%A8%EC%82%B0%EB%A1%9C%20126" target="_blank" rel="noopener" aria-label="네이버 지도에서 인산시스템 위치 보기">
+          <span class="loc__pin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <strong>더리브세종타워 903호</strong>
+          <span>서울특별시 성동구 아차산로 126</span>
+          <span class="loc__go">네이버 지도에서 열기</span>
+        </a>
+      </div>
+      <dl class="info span-6 start-7">
+        <div><dt>회사 이름</dt><dd>인산시스템(주) <span class="en">INSAN SYSTEM Co., Ltd</span></dd></div>
+        <div><dt>대표이사</dt><dd>이철주</dd></div>
+        <div><dt>주소</dt><dd>서울특별시 성동구 아차산로 126 더리브세종타워 903호</dd></div>
+        <div><dt>전화</dt><dd><a href="tel:0269250011">02-6925-0011</a></dd></div>
+        <div><dt>팩스</dt><dd>02-6925-6939</dd></div>
+        <div><dt>홈페이지</dt><dd>www.insansys.co.kr</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section sys-top ground-surface" id="system" aria-labelledby="system-h">
+    <div class="wrap">
+      <h2 id="system-h" class="sys-top__title">시스템 사업</h2>
+      <p class="t-lead measure">대용량 스토리지를 중심으로 SAN 스위치, 클라우드, 빅데이터 인프라를 다룹니다.</p>
+      <ul class="sys-top__links" aria-label="시스템 사업 분야">
+        <li><a href="#storage">스토리지</a></li>
+        <li><a href="#san">SAN 스위치</a></li>
+        <li><a href="#cloud">클라우드</a></li>
+        <li><a href="#bigdata">빅데이터</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section sys sys--lead ground-inverse" id="storage" aria-labelledby="storage-h">
+    <div class="wrap">
+      <div class="grid sys__head">
+        <div class="sys__title span-6">
+          <p class="sys__sub">디지털 엔터프라이즈</p>
+          <h3 id="storage-h" class="t-h2">대용량 스토리지</h3>
+          <p class="measure">늘어나는 업무 데이터를 빠르고 안전하게 담는 것이 데이터센터의 바탕입니다. 대용량 저장 장비부터 데이터 보호, 통합관리까지 회사 규모와 업무 형태에 맞는 구성을 제안합니다.</p>
+        </div>
+        <div class="area__art span-5 start-8" aria-hidden="true"><img src="./images/art-storage.svg" width="400" height="300" alt="" loading="lazy"></div>
+      </div>
+      <div class="sys__items">
+        <div class="sys__feat">
+          <div class="sys__feat-head">
+            <h4>올플래시 · 하이브리드 스토리지</h4>
+            <p>빠른 처리가 필요한 업무부터 큰 용량이 필요한 업무까지, 쓰임에 맞는 저장 장비를 고릅니다.</p>
+          </div>
+          <ul class="vsp" aria-label="올플래시 · 하이브리드 스토리지 제품">
+            <li><span class="vsp__fam">Hitachi Virtual Storage Platform</span><strong>5000 Series</strong></li>
+            <li><span class="vsp__fam">Hitachi Virtual Storage Platform</span><strong>E Series</strong></li>
+            <li><span class="vsp__fam">Hitachi Virtual Storage Platform</span><strong>F</strong></li>
+            <li><span class="vsp__fam">Hitachi Virtual Storage Platform</span><strong>G</strong></li>
+          </ul>
+        </div>
+        <div class="sys__item">
+          <h4>네트워크 스토리지</h4>
+          <div class="sys__body">
+            <p>여러 서버와 사용자가 파일을 함께 쓰는 저장소입니다. 클라우드, 컨테이너 환경과 이어 쓸 수 있습니다.</p>
+            <ul class="plist" aria-label="네트워크 스토리지 제품">
+              <li>Hitachi NAS Platform</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>데이터 보호</h4>
+          <div class="sys__body">
+            <p>장애나 재해가 나도 업무가 멈추지 않도록 데이터를 다른 곳에 실시간으로 복제해 둡니다.</p>
+            <ul class="plist" aria-label="데이터 보호 제품">
+              <li>Global Active Device</li>
+              <li>Remote Replication</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>데이터센터 통합관리</h4>
+          <div class="sys__body">
+            <p>늘어나는 장비를 한 화면에서 살피고, 반복되는 관리 작업을 자동으로 처리합니다.</p>
+            <ul class="plist" aria-label="데이터센터 통합관리 제품">
+              <li>Hitachi Storage Virtualization Operating System</li>
+              <li>Hitachi Ops Center Administrator</li>
+              <li>Hitachi Ops Center Analyzer</li>
+              <li>Hitachi Ops Center Automator</li>
+              <li>Hitachi Ops Center Protector</li>
+              <li>Hyosung Storage Resource Management</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>비즈니스 플랫폼</h4>
+          <div class="sys__body">
+            <p>핵심 업무 프로그램에 맞춰 미리 검증된 구성으로 도입 기간과 운영 부담을 줄입니다.</p>
+            <ul class="plist" aria-label="비즈니스 플랫폼 제품">
+              <li>SAP HANA Platform</li>
+              <li>HIS Blockchain Appliance</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>서버</h4>
+          <div class="sys__body">
+            <p>데이터베이스와 핵심 업무를 안정적으로 돌리는 서버를 공급합니다.</p>
+            <ul class="plist" aria-label="서버 제품">
+              <li>Oracle</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sys ground-surface" id="san" aria-labelledby="san-h">
+    <div class="wrap">
+      <div class="grid sys__head">
+        <div class="sys__title span-6">
+          <p class="sys__sub">데이터센터 스토리지 네트워크</p>
+          <h3 id="san-h" class="t-h2">SAN 스위치</h3>
+          <p class="measure">서버와 스토리지 사이를 전용 광 통신망(파이버 채널)으로 이어, 많은 데이터를 끊김 없이 빠르게 주고받게 합니다. 장비 규모에 맞춰 디렉터와 스위치를 고르고, 먼 거리 연결과 관리 도구까지 함께 구성합니다.</p>
+        </div>
+      </div>
+      <div class="sys__items">
+        <div class="sys__item">
+          <h4>디렉터</h4>
+          <div class="sys__body">
+            <p>큰 데이터센터의 중심에 두는 대형 장비입니다. 포트를 블레이드 단위로 늘릴 수 있고, 최대 128G 속도까지 지원하는 제품군이 있습니다.</p>
+            <ul class="plist" aria-label="디렉터 제품">
+              <li>Brocade X8 Director</li>
+              <li>Brocade X7 Director</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>스위치</h4>
+          <div class="sys__body">
+            <p>랙에 넣어 쓰는 고정형 장비입니다. 32G · 64G · 128G 속도와 포트 수에 따라 작은 구성부터 큰 구성까지 고를 수 있습니다.</p>
+            <ul class="plist" aria-label="스위치 제품">
+              <li>Brocade G820</li>
+              <li>Brocade G730</li>
+              <li>Brocade G720</li>
+              <li>Brocade G710</li>
+              <li>Brocade G630</li>
+              <li>Brocade G620</li>
+              <li>Brocade G610</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>거리 확장</h4>
+          <div class="sys__body">
+            <p>떨어져 있는 데이터센터 사이를 이어 원격 복제와 재해 복구에 씁니다.</p>
+            <ul class="plist" aria-label="거리 확장 제품">
+              <li>Brocade 7850 Extension Switch</li>
+              <li>Brocade 7810 Extension Switch</li>
+              <li>Brocade SX6 Extension Blade</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>관리 소프트웨어</h4>
+          <div class="sys__body">
+            <p>스토리지 네트워크의 상태를 한눈에 보고, 문제를 일찍 찾아 대응하도록 돕습니다.</p>
+            <ul class="plist" aria-label="관리 소프트웨어 제품">
+              <li>Brocade Fabric Vision</li>
+              <li>Brocade SANnav Management Portal</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sys" id="cloud" aria-labelledby="cloud-h">
+    <div class="wrap">
+      <div class="grid sys__head">
+        <div class="sys__title span-6">
+          <p class="sys__sub">클라우드 · 소프트웨어정의</p>
+          <h3 id="cloud-h" class="t-h2">클라우드</h3>
+          <p class="measure">서버 · 스토리지 · 네트워크를 소프트웨어로 묶어, 자원을 언제 어디에 얼마나 쓸지 쉽게 정하고 늘릴 수 있는 데이터센터를 만듭니다.</p>
+        </div>
+        <div class="area__art span-5 start-8" aria-hidden="true"><img src="./images/art-cloud.svg" width="400" height="300" alt="" loading="lazy"></div>
+      </div>
+      <div class="sys__items">
+        <div class="sys__item">
+          <h4>하이퍼컨버지드</h4>
+          <div class="sys__body">
+            <p>서버와 스토리지를 한 장비에 담아 간단하게 시작하고, 필요할 때 장비를 더해 늘립니다. VMware vSAN 기반입니다.</p>
+            <ul class="plist" aria-label="하이퍼컨버지드 제품">
+              <li>Hitachi Unified Compute Platform HC</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>소프트웨어정의 데이터센터</h4>
+          <div class="sys__body">
+            <p>VMware Cloud Foundation 기반으로 회사 안 데이터센터에 하이브리드 클라우드 환경을 구성합니다.</p>
+            <ul class="plist" aria-label="소프트웨어정의 데이터센터 제품">
+              <li>Hitachi Unified Compute Platform HC</li>
+              <li>Hitachi Unified Compute Platform RS</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>클라우드 컴퓨팅</h4>
+          <div class="sys__body">
+            <p>업무 프로그램을 빨리 올리고 쉽게 넓힐 수 있도록, 서버 · 스토리지 · 네트워크를 미리 묶은 구성으로 인프라를 단순하게 만듭니다.</p>
+            <ul class="plist" aria-label="클라우드 컴퓨팅 제품">
+              <li>Hitachi Unified Compute Platform RS</li>
+              <li>Hitachi Unified Compute Platform CI</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>클라우드 오브젝트 플랫폼</h4>
+          <div class="sys__body">
+            <p>빠르게 늘어나는 문서 · 영상 · 기록 데이터를 한곳에 보관하고, 어디서든 꺼내 쓸 수 있게 합니다.</p>
+            <ul class="plist" aria-label="클라우드 오브젝트 플랫폼 제품">
+              <li>Hitachi Content Platform</li>
+              <li>Hitachi Content Platform Gateway</li>
+              <li>Hitachi Content Platform Anywhere</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sys ground-surface" id="bigdata" aria-labelledby="bigdata-h">
+    <div class="wrap">
+      <div class="grid sys__head">
+        <div class="sys__title span-6">
+          <p class="sys__sub">빅데이터 · 사물인터넷</p>
+          <h3 id="bigdata-h" class="t-h2">빅데이터</h3>
+          <p class="measure">영상, 기기, 업무 시스템에 흩어진 데이터를 모으고 분석해 실제 업무에 쓸 수 있게 하는 환경을 구축합니다.</p>
+        </div>
+        <div class="area__art span-5 start-8" aria-hidden="true"><img src="./images/art-bigdata.svg" width="400" height="300" alt="" loading="lazy"></div>
+      </div>
+      <div class="sys__items">
+        <div class="sys__item">
+          <h4>비디오 인텔리전스</h4>
+          <div class="sys__body">
+            <p>CCTV 등 영상 데이터를 모아 관리하고 분석해 안전 관리와 운영에 활용합니다.</p>
+            <ul class="plist" aria-label="비디오 인텔리전스 제품">
+              <li>Hitachi Video Management Platform</li>
+              <li>Smart Edge Gateway</li>
+              <li>Hitachi Visualization Suite</li>
+              <li>Live Face Matching &amp; Similar Face Search</li>
+              <li>Hitachi Video Analytics</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>컨텐츠 인텔리전스</h4>
+          <div class="sys__body">
+            <p>회사 곳곳의 저장소에 흩어진 데이터를 한 화면에서 찾고 관리합니다.</p>
+            <ul class="plist" aria-label="컨텐츠 인텔리전스 제품">
+              <li>Hitachi Content Intelligence</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>빅데이터 분석</h4>
+          <div class="sys__body">
+            <p>데이터 모으기부터 정리, 분석, 활용까지 한 흐름으로 처리합니다.</p>
+            <ul class="plist" aria-label="빅데이터 분석 제품">
+              <li>Pentaho Enterprise Edition</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sys__item">
+          <h4>IoT 플랫폼</h4>
+          <div class="sys__body">
+            <p>설비와 기기에서 나오는 데이터를 모아 운영 효율을 높이는 데 씁니다.</p>
+            <ul class="plist" aria-label="IoT 플랫폼 제품">
+              <li>Lumada</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact ground-inverse" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact__in">
+      <h2 id="contact-h">온라인문의</h2>
+      <p class="t-lead">구성 상담과 견적은 전화로 문의해 주세요.</p>
+      <a class="contact__tel" href="tel:0269250011">02-6925-0011</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="./images/logo-en.png" width="2032" height="343" alt="INSAN SYSTEM Co., Ltd" loading="lazy">
+    <p>인산시스템(주) · 대표이사 이철주<br>서울특별시 성동구 아차산로 126 더리브세종타워 903호<br>전화 02-6925-0011 · 팩스 02-6925-6939</p>
+    <p class="foot__c">© 인산시스템(주)</p>
+  </div>
+</footer>
+</body>
+</html>
